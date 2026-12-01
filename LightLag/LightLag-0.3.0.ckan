@@ -1,0 +1,54 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "LightLag",
+  "name": "LightLag",
+  "abstract": "Light-speed signal delay and a command queue for CommNet probes. Works with stock CommNet, DishNet and RealAntennas",
+  "author": [
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "ksp_version_min": "1.12.0",
+  "ksp_version_max": "1.12.99",
+  "depends": [
+    {
+      "name": "Harmony2"
+    }
+  ],
+  "recommends": [
+    {
+      "name": "DishNet"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "RealAntennas"
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "RemoteTech"
+    },
+    {
+      "name": "SignalDelay"
+    }
+  ],
+  "install": [
+    {
+      "find": "GameData/LightLag",
+      "install_to": "GameData"
+    }
+  ],
+  "release_status": "testing",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/LightLag",
+    "repository": "https://github.com/MinmusMachineWorks/LightLag",
+    "bugtracker": "https://github.com/MinmusMachineWorks/LightLag/issues"
+  },
+  "version": "0.3.0",
+  "download": "https://github.com/MinmusMachineWorks/LightLag/releases/download/v0.3.0/LightLag-v0.3.0.zip",
+  "download_size": 71621,
+  "download_hash": {
+    "sha256": "EDA83E03345542201238F7067EE7966C5AA74F40958D1A6C9C8CC0691535727B"
+  },
+  "release_date": "2026-12-01T23:06:26Z"
+}
