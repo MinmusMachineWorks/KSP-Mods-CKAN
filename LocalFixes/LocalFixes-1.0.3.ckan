@@ -1,0 +1,39 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "LocalFixes",
+  "name": "LocalFixes",
+  "abstract": "Personal fixes and settings for my KSP 1.12 mod set: Module Manager patches and a small plugin (master volume after EVE, ToolbarController stand-ins)",
+  "author": [
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "ksp_version_min": "1.12.0",
+  "ksp_version_max": "1.12.99",
+  "depends": [
+    {
+      "name": "ModuleManager"
+    },
+    {
+      "name": "ToolbarController"
+    }
+  ],
+  "install": [
+    {
+      "find": "GameData/zz_LocalFixes",
+      "install_to": "GameData"
+    }
+  ],
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "repository": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "bugtracker": "https://github.com/MinmusMachineWorks/LocalFixes/issues"
+  },
+  "version": "1.0.3",
+  "download": "https://github.com/MinmusMachineWorks/LocalFixes/releases/download/v1.0.3/LocalFixes-v1.0.3.zip",
+  "download_size": 18134,
+  "download_hash": {
+    "sha256": "38A5DB502CA89549F0B0B5F0CD88E204DC83782CC577C4924846E236AB1D4704"
+  },
+  "release_date": "2026-12-01T02:34:55Z"
+}
