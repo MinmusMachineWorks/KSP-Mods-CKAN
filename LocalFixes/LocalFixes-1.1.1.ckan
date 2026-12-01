@@ -1,0 +1,42 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "LocalFixes",
+  "name": "LocalFixes",
+  "abstract": "Personal fixes and settings for my KSP 1.12 mod set: Module Manager patches and a small plugin (master volume after EVE, ToolbarController stand-ins, MechJeb for probes only with just its autopilots)",
+  "author": [
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "ksp_version_min": "1.12.0",
+  "ksp_version_max": "1.12.99",
+  "depends": [
+    {
+      "name": "ModuleManager"
+    },
+    {
+      "name": "ToolbarController"
+    },
+    {
+      "name": "Harmony2"
+    }
+  ],
+  "install": [
+    {
+      "find": "GameData/zz_LocalFixes",
+      "install_to": "GameData"
+    }
+  ],
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "repository": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "bugtracker": "https://github.com/MinmusMachineWorks/LocalFixes/issues"
+  },
+  "version": "1.1.1",
+  "download": "https://github.com/MinmusMachineWorks/LocalFixes/releases/download/v1.1.1/LocalFixes-v1.1.1.zip",
+  "download_size": 22335,
+  "download_hash": {
+    "sha256": "802025CBCB3C0F9ACF164F67EDBE0040354C74054C97A402558269F63298BE97"
+  },
+  "release_date": "2026-12-01T04:40:45Z"
+}
