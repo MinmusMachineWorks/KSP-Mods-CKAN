@@ -1,0 +1,42 @@
+{
+  "spec_version": "v1.26",
+  "identifier": "LightLagMechJeb",
+  "name": "LightLagMechJeb",
+  "abstract": "Routes MechJeb autopilot commands through LightLag's signal-delay queue",
+  "author": [
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "ksp_version_min": "1.8",
+  "ksp_version_max": "1.12.5",
+  "depends": [
+    {
+      "name": "MechJeb2"
+    },
+    {
+      "name": "LightLag"
+    },
+    {
+      "name": "Harmony2"
+    }
+  ],
+  "install": [
+    {
+      "find": "GameData/LightLagMechJeb",
+      "install_to": "GameData"
+    }
+  ],
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/LightLagMechJeb",
+    "repository": "https://github.com/MinmusMachineWorks/LightLagMechJeb",
+    "bugtracker": "https://github.com/MinmusMachineWorks/LightLagMechJeb/issues"
+  },
+  "version": "0.2.0",
+  "download": "https://github.com/MinmusMachineWorks/LightLagMechJeb/releases/download/v0.2.0/LightLagMechJeb-v0.2.0.zip",
+  "download_size": 18820,
+  "download_hash": {
+    "sha256": "204B180EA7B27A9EC5F8BFCE0ECCFE7EC1C45EAA4D55AC7C34D891E280EE7321"
+  },
+  "release_date": "2026-12-01T01:58:49Z"
+}
