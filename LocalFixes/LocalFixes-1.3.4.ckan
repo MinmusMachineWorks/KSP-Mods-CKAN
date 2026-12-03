@@ -1,0 +1,42 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "LocalFixes",
+  "name": "LocalFixes",
+  "abstract": "Personal fixes and settings for my KSP 1.12 mod set: Module Manager patches and a small plugin (master volume after EVE, ToolbarController stand-ins, MechJeb for probes only with just its autopilots, SCANsat degree signs, Distant Object names over windows)",
+  "author": [
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "ksp_version_min": "1.12.0",
+  "ksp_version_max": "1.12.99",
+  "depends": [
+    {
+      "name": "ModuleManager"
+    },
+    {
+      "name": "ToolbarController"
+    },
+    {
+      "name": "Harmony2"
+    }
+  ],
+  "install": [
+    {
+      "find": "GameData/zz_LocalFixes",
+      "install_to": "GameData"
+    }
+  ],
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "repository": "https://github.com/MinmusMachineWorks/LocalFixes",
+    "bugtracker": "https://github.com/MinmusMachineWorks/LocalFixes/issues"
+  },
+  "version": "1.3.4",
+  "download": "https://github.com/MinmusMachineWorks/LocalFixes/releases/download/v1.3.4/LocalFixes-v1.3.4.zip",
+  "download_size": 31049,
+  "download_hash": {
+    "sha256": "7E685E03E6607AECBD0B4784633DE6593B19363FFCDAF27BD43C29BAB48E0F85"
+  },
+  "release_date": "2026-12-03T05:40:01Z"
+}
