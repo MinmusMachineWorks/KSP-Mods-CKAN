@@ -1,0 +1,53 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "USIKolClassSuitsRedux-MM",
+  "name": "USI Kolonization Class Suits Redux (MMW)",
+  "abstract": "Class suits for the stock and USI Kolonization classes through TextureReplacer, assigned by class",
+  "description": "Minmus Machine Works package of overkill13's USI Kolonization Class Suits Redux 1.0.3 for KSP 1.12: the original textures unchanged, plus the TextureReplacer ClassSuits block that assigns each class its suit. It replaces the original USIKolClassSuitsRedux package (provides and conflicts with it).",
+  "author": [
+    "overkill13",
+    "Machine-Maker"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "release_status": "stable",
+  "ksp_version_min": "1.12",
+  "ksp_version_max": "1.12.99",
+  "tags": [
+    "suits",
+    "graphics",
+    "crewed"
+  ],
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/USIKolClassSuitsRedux",
+    "repository": "https://github.com/MinmusMachineWorks/USIKolClassSuitsRedux",
+    "bugtracker": "https://github.com/MinmusMachineWorks/USIKolClassSuitsRedux/issues",
+    "spacedock": "https://spacedock.info/mod/2035/%5BTextureReplacer%5D%20USI%20Kolonization%20Class%20Suits%20Redux",
+    "x_upstream": "https://forum.kerbalspaceprogram.com/index.php?/topic/180918-16-usi-kolonization-class-suits-redux/"
+  },
+  "provides": [
+    "USIKolClassSuitsRedux"
+  ],
+  "conflicts": [
+    {
+      "name": "USIKolClassSuitsRedux"
+    }
+  ],
+  "depends": [
+    {
+      "name": "TextureReplacer"
+    }
+  ],
+  "install": [
+    {
+      "find": "USIKolClassSuitsRedux",
+      "install_to": "GameData"
+    }
+  ],
+  "version": "1.0.3.1",
+  "download": "https://github.com/MinmusMachineWorks/USIKolClassSuitsRedux/releases/download/v1.0.3.1/USIKolClassSuitsRedux-MM-v1.0.3.1.zip",
+  "download_size": 221850810,
+  "download_hash": {
+    "sha256": "4B3574FD28C98E788471B8FD18FD89A4FD80C130E494AD167E4633018CF15565"
+  },
+  "release_date": "2026-12-05T02:15:58Z"
+}
