@@ -1,0 +1,77 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "ReStrategia-MM",
+  "name": "ReStrategia (MMW)",
+  "abstract": "An updated complete rewrite of KSP's strategy system, with community fixes",
+  "description": "Minmus Machine Works fork of https://github.com/MegaPiggy/ReStrategia: upstream's unreleased fixes (the Strategia Module Manager pass, the KSC stutter fix, the administration building's active-strategy count), built and released. It replaces the official ReStrategia package (provides and conflicts with it), so mods that depend on ReStrategia still install.",
+  "author": [
+    "nightingale",
+    "MegaPiggy",
+    "Machine-Maker"
+  ],
+  "license": "MIT",
+  "release_status": "stable",
+  "ksp_version_min": "1.12.5",
+  "ksp_version_max": "1.12.99",
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/ReStrategia",
+    "repository": "https://github.com/MinmusMachineWorks/ReStrategia",
+    "bugtracker": "https://github.com/MinmusMachineWorks/ReStrategia/issues",
+    "manual": "https://github.com/jrossignol/Strategia/wiki",
+    "x_upstream": "https://github.com/MegaPiggy/ReStrategia"
+  },
+  "provides": [
+    "ReStrategia"
+  ],
+  "conflicts": [
+    {
+      "name": "ReStrategia"
+    },
+    {
+      "name": "Strategia"
+    }
+  ],
+  "depends": [
+    {
+      "name": "CustomBarnKit"
+    },
+    {
+      "name": "ContractConfigurator"
+    },
+    {
+      "name": "ModuleManager"
+    }
+  ],
+  "supports": [
+    {
+      "name": "Komplexity"
+    },
+    {
+      "name": "Kopernicus"
+    },
+    {
+      "name": "KopernicusExpansionContinueder"
+    },
+    {
+      "name": "Singularity"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "ProbesBeforeCrew"
+    }
+  ],
+  "install": [
+    {
+      "find": "ReStrategia",
+      "install_to": "GameData"
+    }
+  ],
+  "version": "2.0.0.1",
+  "download": "https://github.com/MinmusMachineWorks/ReStrategia/releases/download/v2.0.0.1/ReStrategia-MM-v2.0.0.1.zip",
+  "download_size": 301950,
+  "download_hash": {
+    "sha256": "0E8DDBCBB8CF684EB8CE2932F3660C44C298E99E014ED3DE0AA98752A8B43889"
+  },
+  "release_date": "2026-12-05T02:13:51Z"
+}
