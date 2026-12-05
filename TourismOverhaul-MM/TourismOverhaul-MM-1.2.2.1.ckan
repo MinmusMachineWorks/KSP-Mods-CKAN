@@ -1,0 +1,59 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "TourismOverhaul-MM",
+  "name": "Tourism Overhaul (MMW)",
+  "abstract": "Completely revamps tourism contracts, with community fixes",
+  "description": "Minmus Machine Works fork of https://github.com/iLikeGothMommys/TourismOverhaul with community fixes (Strategia's Pilot Focus boosts all of its tourism contracts). It replaces the official TourismOverhaul package (provides and conflicts with it), so mods that depend on TourismOverhaul still install.",
+  "author": [
+    "iLikeGothMommys",
+    "Machine-Maker"
+  ],
+  "license": "CC-BY-NC-SA",
+  "release_status": "stable",
+  "ksp_version_min": "1.12",
+  "ksp_version_max": "1.12.99",
+  "tags": [
+    "career",
+    "config"
+  ],
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/TourismOverhaul",
+    "repository": "https://github.com/MinmusMachineWorks/TourismOverhaul",
+    "bugtracker": "https://github.com/MinmusMachineWorks/TourismOverhaul/issues",
+    "x_upstream": "https://github.com/iLikeGothMommys/TourismOverhaul"
+  },
+  "provides": [
+    "TourismOverhaul"
+  ],
+  "conflicts": [
+    {
+      "name": "TourismOverhaul"
+    }
+  ],
+  "depends": [
+    {
+      "name": "ModuleManager"
+    },
+    {
+      "name": "ContractConfigurator"
+    }
+  ],
+  "recommends": [
+    {
+      "name": "ReStrategia"
+    }
+  ],
+  "install": [
+    {
+      "find": "Tourism Overhaul",
+      "install_to": "GameData/ContractPacks"
+    }
+  ],
+  "version": "1.2.2.1",
+  "download": "https://github.com/MinmusMachineWorks/TourismOverhaul/releases/download/v1.2.2.1/TourismOverhaul-MM-v1.2.2.1.zip",
+  "download_size": 128875,
+  "download_hash": {
+    "sha256": "6951F61F890785DEF5E3801A059FAA49D567F91A539BE4FCD8C95CE930E71EE2"
+  },
+  "release_date": "2026-12-05T02:12:40Z"
+}
