@@ -1,0 +1,75 @@
+{
+  "spec_version": "v1.4",
+  "identifier": "ShipManifest-MM",
+  "name": "Ship Manifest (MMW)",
+  "abstract": "Manages Crew, Science, & Resources on a given vessel, with community fixes",
+  "description": "Minmus Machine Works fork of https://github.com/PapaJoesSoup/ShipManifest with community fixes (windows resize only while their handle is dragged with the left button). It replaces the official ShipManifest package (provides and conflicts with it), so mods that depend on ShipManifest still install.",
+  "author": [
+    "Papa_Joe",
+    "Micha",
+    "Machine-Maker"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "release_status": "stable",
+  "ksp_version_min": "1.12",
+  "ksp_version_max": "1.12.99",
+  "tags": [
+    "plugin",
+    "information",
+    "crewed",
+    "science",
+    "resources",
+    "convenience"
+  ],
+  "localizations": [
+    "de-de",
+    "en-us",
+    "es-es",
+    "zh-cn"
+  ],
+  "resources": {
+    "homepage": "https://github.com/MinmusMachineWorks/ShipManifest",
+    "repository": "https://github.com/MinmusMachineWorks/ShipManifest",
+    "bugtracker": "https://github.com/MinmusMachineWorks/ShipManifest/issues",
+    "manual": "https://github.com/PapaJoesSoup/ShipManifest/wiki",
+    "x_upstream": "https://github.com/PapaJoesSoup/ShipManifest"
+  },
+  "provides": [
+    "ShipManifest"
+  ],
+  "conflicts": [
+    {
+      "name": "ShipManifest"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "ConnectedLivingSpace"
+    },
+    {
+      "name": "Toolbar"
+    },
+    {
+      "name": "DeepFreeze"
+    },
+    {
+      "name": "RemoteTech"
+    },
+    {
+      "name": "ModuleManager"
+    }
+  ],
+  "install": [
+    {
+      "find": "ShipManifest",
+      "install_to": "GameData"
+    }
+  ],
+  "version": "6.0.8.1",
+  "download": "https://github.com/MinmusMachineWorks/ShipManifest/releases/download/v6.0.8.1/ShipManifest-MM-v6.0.8.1.zip",
+  "download_size": 702464,
+  "download_hash": {
+    "sha256": "12437C1E7D842DB7F6D737EADF0AC3014175B19CD34D011145452BA9A7BA0FC7"
+  },
+  "release_date": "2026-12-05T02:13:16Z"
+}
